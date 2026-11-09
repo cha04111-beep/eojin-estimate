@@ -1,0 +1,24 @@
+{
+  "name": "어진 ESTIMATE 2.1 - 어진환경개발 견적",
+  "short_name": "어진 견적",
+  "description": "철거·인테리어 바로 견적, 내부 손익 선택 표시",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#0d4d37",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
